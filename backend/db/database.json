@@ -1,0 +1,9 @@
+{
+  "accounts": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "balance": 0
+    }
+  ]
+}
