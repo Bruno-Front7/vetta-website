@@ -48,25 +48,6 @@ Créditos
 - Bruno — Desenvolvimento frontend e design
 - Danilashionshion — Backend / colaborador
 
-Como colaborar / publicar no GitHub
-
-Opções rápidas:
-- Convidar `Danilashionshion` como collaborator nas Settings do seu repositório (recomendado).
-- Ou, se ele criar um repositório vazio no GitHub, adicione a remote dele e faça push:
-
-```bash
-# exemplo (substitua pela URL real do repo do Danilashionshion)
-git remote add dani https://github.com/Danilashionshion/vetta-website.git
-git push dani main
-```
-
-Para marcar co-autoria em um commit existente (opcional):
-
-```bash
-git commit --amend -m "Mensagem do commit\n\nCo-authored-by: Danilashionshion <email@exemplo.com>"
-git push --force
-```
-
 Contato
 - Bruno — ((11)941007670 ou perfil GitHub)
-- Danilashionshion — (adicione perfil GitHub)
+- Danilashionshion — ((11 98311-5205))
